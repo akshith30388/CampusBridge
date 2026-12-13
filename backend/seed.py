@@ -1,4 +1,4 @@
-"""Reset and seed the CampusCare demo database.  Usage:  python seed.py"""
+"""Reset and seed the CampusBridge demo database.  Usage:  python seed.py"""
 from datetime import timedelta
 
 import config
@@ -101,7 +101,7 @@ def run():
     pw = hash_password(DEMO_PASSWORD)  # one hash reused for speed; each real user would get its own salt
     users = {}
     for uname, name, role, dcode, level, skills, title in STAFF:
-        u = User(username=uname, full_name=name, email=f"{uname}@campuscare.edu", password_hash=pw, role_id=roles[role].id)
+        u = User(username=uname, full_name=name, email=f"{uname}@campusbridge.edu", password_hash=pw, role_id=roles[role].id)
         db.add(u)
         db.flush()
         db.add(StaffProfile(user_id=u.id, department_id=depts[dcode].id if dcode else None, skills=skills, hierarchy_level=level,
@@ -115,7 +115,7 @@ def run():
     students = []
     for i, name in enumerate(STUDENTS, 1):
         prog, year = ("CSE", 2027) if i <= 14 else ("ECE", 2027) if i <= 17 else ("ME", 2027)
-        u = User(username=f"student{i:02d}", full_name=name, email=f"student{i:02d}@campuscare.edu", password_hash=pw,
+        u = User(username=f"student{i:02d}", full_name=name, email=f"student{i:02d}@campusbridge.edu", password_hash=pw,
                  role_id=roles["STUDENT"].id, program=prog, batch_year=year)
         db.add(u)
         students.append(u)

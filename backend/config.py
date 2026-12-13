@@ -10,7 +10,7 @@ except Exception:  # dotenv is optional
     pass
 
 ROOT = Path(__file__).resolve().parent.parent
-DB_PATH = ROOT / "database" / "campuscare.db"
+DB_PATH = ROOT / "database" / "campusbridge.db"
 
 DATABASE_URL = os.getenv("DATABASE_URL", f"sqlite:///{DB_PATH}")
 SECRET_KEY = os.getenv("SECRET_KEY", "dev-only-change-me-in-.env")

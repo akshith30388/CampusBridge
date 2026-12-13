@@ -169,7 +169,7 @@ export function StudentDashboard() {
         <div className="max-w-3xl">
           <div className="inline-flex items-center gap-1.5 rounded-full bg-white/10 border border-white/15 px-3 py-1 text-xs font-semibold text-blue-100 mb-3">
             <Sparkles className="h-3.5 w-3.5 text-teal-300" />
-            Hi {user.full_name.split(' ')[0]} · CampusCare Student Portal
+            Hi {user.full_name.split(' ')[0]} · CampusBridge Student Portal
           </div>
           <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">
             Don't know where to get help? Start here.
@@ -635,7 +635,7 @@ export function NewRequest() {
               <Bot className="h-4 w-4" />
             </span>
             <div>
-              <div className="text-sm font-bold text-ink">CampusCare Triage Assistant</div>
+              <div className="text-sm font-bold text-ink">CampusBridge Triage Assistant</div>
               <div className="text-[11px] text-route font-medium flex items-center gap-1">
                 <span className="h-1.5 w-1.5 rounded-full bg-route" />
                 Connected to automated triage & routing engine
@@ -1090,7 +1090,7 @@ export function StudentProfile() {
     <div className="max-w-2xl mx-auto space-y-6">
       <div>
         <h1 className="text-2xl font-extrabold text-ink">Student Profile</h1>
-        <p className="text-sm text-ink-mute mt-1">Your CampusCare account details and privacy information.</p>
+        <p className="text-sm text-ink-mute mt-1">Your CampusBridge account details and privacy information.</p>
       </div>
 
       <Section title="Account Information">

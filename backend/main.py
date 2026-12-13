@@ -30,7 +30,7 @@ async def lifespan(app: FastAPI):
     task.cancel()
 
 
-app = FastAPI(title="CampusCare API", description="AI-Powered Student Triage & Intelligent Support Routing", lifespan=lifespan)
+app = FastAPI(title="CampusBridge API", description="AI-Powered Student Triage & Intelligent Support Routing", lifespan=lifespan)
 app.add_middleware(CORSMiddleware, allow_origins=config.CORS_ORIGINS, allow_credentials=True, allow_methods=["*"], allow_headers=["*"])
 
 for r in (auth.router, requests.router, triage.router, staff.router, admin.router):

@@ -68,7 +68,7 @@ export function BrandLogo({ dark = false }) {
         <Sparkles className="h-4 w-4" />
       </span>
       <span className="flex flex-col leading-none">
-        <span className={`text-base font-bold tracking-tight ${dark ? 'text-white' : 'text-ink'}`}>CampusCare</span>
+        <span className={`text-base font-bold tracking-tight ${dark ? 'text-white' : 'text-ink'}`}>CampusBridge</span>
         <span className={`text-[10px] font-medium ${dark ? 'text-white/60' : 'text-ink-mute hidden xl:block'}`}>Student Triage & Routing</span>
       </span>
     </span>

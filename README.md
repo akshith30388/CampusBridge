@@ -1,4 +1,4 @@
-# 🏫 CampusCare
+# 🏫 CampusBridge
 ### The Right Support. Without the Runaround.
 
 **AI-Powered Student Triage & Routing Platform**
@@ -11,7 +11,7 @@
 
 **Track 01 – Student Triage & Routing**
 
-CampusCare addresses a common challenge in university environments: students often struggle to identify the right department for their problems, experience repeated redirection, and have to explain the same issue multiple times.
+CampusBridge addresses a common challenge in university environments: students often struggle to identify the right department for their problems, experience repeated redirection, and have to explain the same issue multiple times.
 
 Our goal is simple: **Students should not need to understand university administration to receive the support they need.**
 
@@ -39,7 +39,7 @@ This can lead to:
 
 ## 💡 Our Solution
 
-CampusCare provides a unified AI-powered entry point for student support.
+CampusBridge provides a unified AI-powered entry point for student support.
 
 Students describe their problems in natural language. The system understands the issue, identifies the appropriate support department, evaluates urgency, and recommends a routing path.
 
@@ -89,7 +89,7 @@ Our approach combines AI-assisted understanding with structured routing rules an
 
 ---
 
-## 🔄 How CampusCare Works
+## 🔄 How CampusBridge Works
 
 ```mermaid
 flowchart TD
@@ -117,9 +117,9 @@ flowchart TD
 
 ---
 
-## 🧠 What Makes CampusCare Different?
+## 🧠 What Makes CampusBridge Different?
 
-| Traditional Support System | CampusCare |
+| Traditional Support System | CampusBridge |
 |---|---|
 | Students select departments themselves | AI helps identify the right department |
 | Mostly fixed forms | Natural-language issue understanding |
@@ -150,7 +150,7 @@ Regardless of where a student starts, their issue should reach the appropriate s
 
 ## 🔐 Responsible AI & Human Oversight
 
-CampusCare does not treat every AI prediction as an unquestionable decision.
+CampusBridge does not treat every AI prediction as an unquestionable decision.
 
 The system incorporates:
 - Confidence-based routing decisions.
@@ -174,8 +174,8 @@ The objective is to use AI to improve support accessibility while retaining appr
 ### Clone the repository
 
 ```bash
-git clone https://github.com/akshith30388/CampusCare.git
-cd CampusCare
+git clone https://github.com/akshith30388/CampusBridge.git
+cd CampusBridge
 ```
 
 ### Environment Setup
@@ -230,7 +230,7 @@ Open the local development URL displayed by Vite (`http://localhost:5173`).
 ## 📸 Screenshots & Demo
 
 ### Sign In
-![CampusCare Sign In](docs/screenshots/01-login.png)
+![CampusBridge Sign In](docs/screenshots/01-login.png)
 
 ### Student Portal
 ![Student Portal](docs/screenshots/02-student-portal.png)
@@ -277,4 +277,4 @@ Add team member names, roles, and contributions here.
 
 We believe accessing university support should be simple, transparent, and human.
 
-**CampusCare transforms student support from a process where students must find the right department into a system where the right support finds the student.**
+**CampusBridge transforms student support from a process where students must find the right department into a system where the right support finds the student.**

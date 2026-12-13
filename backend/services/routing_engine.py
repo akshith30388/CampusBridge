@@ -1,4 +1,4 @@
-"""CampusCare routing engine: triage -> sensitivity -> scope -> clustering -> impact priority ->
+"""CampusBridge routing engine: triage -> sensitivity -> scope -> clustering -> impact priority ->
 department selection -> workload-aware assignment -> SLA -> escalation.
 All decisions are deterministic given the classifier output and are explained in plain language."""
 from collections import Counter

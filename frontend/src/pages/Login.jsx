@@ -57,7 +57,7 @@ export default function Login({ register }) {
             <span className="text-blue-200">Without the runaround.</span>
           </h1>
           <p className="mt-5 text-blue-100/85 text-base lg:text-lg leading-relaxed">
-            Describe what's happening in your own words. CampusCare identifies the right university department,
+            Describe what's happening in your own words. CampusBridge identifies the right university department,
             protects sensitive requests, detects campus-wide issues, and escalates anything that stalls.
           </p>
 
@@ -87,7 +87,7 @@ export default function Login({ register }) {
           <form onSubmit={submit} className="space-y-4">
             <div>
               <h2 className="text-2xl font-extrabold text-ink">
-                {register ? 'Create a student account' : 'Sign in to CampusCare'}
+                {register ? 'Create a student account' : 'Sign in to CampusBridge'}
               </h2>
               <p className="text-sm text-ink-mute mt-1">
                 {register ? 'Register to submit and track your support requests.' : 'Access your student portal or staff workspace.'}
